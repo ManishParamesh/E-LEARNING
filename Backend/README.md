@@ -18,7 +18,7 @@ This guide will help you set up the backend environment for development or produ
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/mohammedshahid096/Learning_Management_MERN.git
+git clone https://github.com/.git
 cd Learning_Management_MERN
 cd Frontend
 ```
